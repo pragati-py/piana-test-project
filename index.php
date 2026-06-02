@@ -28,17 +28,19 @@ try {
             margin: 20px auto;
         }
         th, td {
-            border: 1px solid #333;
+            border: 1px solid #5b0c8f;
             padding: 8px 12px;
             text-align: left;
         }
         th {
-            background-color: #f4f4f4;
+            background-color: #c0ebaf;
         }
     </style>
 </head>
 <body>
-    <h2 style="text-align: center;">Employees Data</h2>
+    <h2 style="text-align: center;">Employees Records
+        
+    </h2>
 
     <table>
 
